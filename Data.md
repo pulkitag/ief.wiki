@@ -2,7 +2,7 @@
 
 Official [link](http://human-pose.mpi-inf.mpg.de/) provides data in matlab format. 
 
-Annotation data in pythonic format processed by @pulkitag can be downloaded from this [link](www.cs.berkeley.edu/~pulkitag/mpii_trainval_annotations.tar). The folder contains two files:
+Annotation data in pythonic format processed by @pulkitag can be downloaded from this [link](https://www.cs.berkeley.edu/~pulkitag/ief/mpii_trainval_annotations.tar). The folder contains two files:
 
 - train_data.pkl
 - val_data.pkl
